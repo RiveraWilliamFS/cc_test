@@ -1,0 +1,12 @@
+{
+  "name": "testing_assignment_video_variant",
+  "version": "1.0.0",
+  "description": "TDD assignment variant: obscure credit card numbers (12\u201316 chars)",
+  "main": "total.js",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
